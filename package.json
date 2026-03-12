@@ -1,0 +1,25 @@
+{
+  "name": "unipds-exemplo-00",
+  "version": "1.0.0",
+  "description": "Software Engineering in Applied AI - UNIPDS - Module 2",
+  "main": "index.js",
+  "types": "module",
+  "scripts": {
+    "start": "node --no-warnings --watch index.js", 
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rodolfosalasdev/unipds-exemplo-00.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rodolfosalasdev/unipds-exemplo-00/issues"
+  },
+  "homepage": "https://github.com/rodolfosalasdev/unipds-exemplo-00#readme",
+  "dependencies": {
+    "@tensorflow/tfjs-node": "4.22"
+  }
+}
